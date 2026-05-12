@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Namma-Shaale Inventory</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="inventory">Inventory</string>
+    <string name="audit">Audit</string>
+    <string name="health_score">Health Score</string>
+    <string name="working">WORKING</string>
+    <string name="total">TOTAL</string>
+    <string name="broken">BROKEN</string>
+    <string name="needs_repair">NEEDS REPAIR</string>
+    <string name="start_audit">Start Monthly Audit</string>
+    <string name="add_asset">Add Asset</string>
+    <string name="search_hint">Search UID Or Name</string>
+    <string name="no_records">ZERO RECORDS FOUND IN INVENTORY</string>
+    <string name="commit_audit">Commit Audit</string>
+    <string name="cancel">Cancel</string>
+    <string name="asset_name">Asset Name</string>
+    <string name="serial_number">Serial Number / UID</string>
+    <string name="category">Category</string>
+    <string name="estimated_value">Estimated Value (₹)</string>
+    <string name="register_asset">Register Asset</string>
+    <string name="capture_proof">Capture Visual Proof</string>
+    <string name="condition_history">Condition History</string>
+    <string name="decommission">Decommission</string>
+    <string name="kannada">ಕನ್ನಡ</string>
+    <string name="language">Language</string>
+    <string name="dashboard_subtitle">Real-time school asset overview</string>
+    <string name="inventory_subtitle">Manage and track school assets</string>
+    <string name="audit_subtitle">Perform the monthly condition health check</string>
+    <string name="health_score_desc">Percentage of assets currently in \"Green\" condition. Aim for 100% to ensure optimal learning quality.</string>
+    <string name="needs_attention">Needs Attention</string>
+    <string name="needs_attention_subtitle">Items marked as Yellow or Red condition</string>
+    <string name="overdue_alert">%1$d items haven\'t been audited in over 30 days!</string>
+    <string name="data_saved">Data Saved Locally</string>
+    <string name="no_repair_needed">NO ITEMS REQUIRE ATTENTION</string>
+</resources>

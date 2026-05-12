@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">ನಮ್ಮ ಶಾಲೆ ಇನ್ವೆಂಟರಿ</string>
+    <string name="dashboard">ಡ್ಯಾಶ್‌ಬೋರ್ಡ್</string>
+    <string name="inventory">ದಾಸ್ತಾನು ಪಟ್ಟಿ</string>
+    <string name="audit">ತಪಾಸಣೆ</string>
+    <string name="health_score">ಆರೋಗ್ಯ ಸ್ಕೋರ್</string>
+    <string name="working">ಕೆಲಸ ಮಾಡುತ್ತಿದೆ</string>
+    <string name="total">ಒಟ್ಟು</string>
+    <string name="start_audit">ಮಾಸಿಕ ತಪಾಸಣೆ ಪ್ರಾರಂಭಿಸಿ</string>
+    <string name="add_asset">ವಸ್ತು ಸೇರಿಸಿ</string>
+    <string name="search_hint">UID ಅಥವಾ ಹೆಸರನ್ನು ಹುಡುಕಿ</string>
+    <string name="no_records">ದಾಸ್ತಾನು ಪಟ್ಟಿಯಲ್ಲಿ ಯಾವುದೇ ಮಾಹಿತಿ ಇಲ್ಲ</string>
+    <string name="commit_audit">ತಪಾಸಣೆ ಸಲ್ಲಿಸಿ</string>
+    <string name="cancel">ರದ್ದುಗೊಳಿಸಿ</string>
+    <string name="asset_name">ವಸ್ತುವಿನ ಹೆಸರು</string>
+    <string name="serial_number">ಸೀರಿಯಲ್ ಸಂಖ್ಯೆ / UID</string>
+    <string name="category">ವರ್ಗ</string>
+    <string name="estimated_value">ಅಂದಾಜು ಮೌಲ್ಯ (₹)</string>
+    <string name="register_asset">ನೋಂದಾಯಿಸಿ</string>
+    <string name="capture_proof">ಫೋಟೋ ತೆಗೆಯಿರಿ</string>
+    <string name="condition_history">ಸ್ಥಿತಿಯ ಇತಿಹಾಸ</string>
+    <string name="decommission">ತೆಗೆದುಹಾಕಿ</string>
+    <string name="kannada">ಕನ್ನಡ</string>
+    <string name="language">ಭಾಷೆ</string>
+    <string name="dashboard_subtitle">ಶಾಲಾ ಆಸ್ತಿಯ ನೈಜ-ಸಮಯದ ಅವಲೋಕನ</string>
+    <string name="inventory_subtitle">ಶಾಲಾ ಆಸ್ತಿಗಳನ್ನು ನಿರ್ವಹಿಸಿ ಮತ್ತು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ</string>
+    <string name="audit_subtitle">ಮಾಸಿಕ ಆರೋಗ್ಯ ತಪಾಸಣೆ ಮಾಡಿ</string>
+    <string name="health_score_desc">ಪ್ರಸ್ತುತ "ಹಸಿರು" ಸ್ಥಿತಿಯಲ್ಲಿರುವ ಆಸ್ತಿಗಳ ಶೇಕಡಾವಾರು. ಕಲಿಕೆಯ ಗುಣಮಟ್ಟವನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಲು 100% ಗುರಿಯನ್ನು ಹೊಂದಿರಿ.</string>
+</resources>
